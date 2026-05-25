@@ -122,9 +122,9 @@ return [
             'database' => env('DB_DATABASE', 'eclinic'),
             'username' => env('DB_USERNAME'),
             'password' => env('DB_PASSWORD'),
-            'options' => [
-                'database' => env('DB_AUTHENTICATION_DATABASE', 'admin'),
-            ],
+            'options' => array_filter([
+                'database' => env('DB_AUTHENTICATION_DATABASE'),
+            ]),
         ],
 
     ],

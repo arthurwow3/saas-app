@@ -53,9 +53,3 @@ docker compose logs -f app web node worker mongodb redis mailhog
 - `SESSION_DRIVER=redis` e `CACHE_STORE=redis` configurados.
 - Banco principal configurado como `mongodb`.
 - Worker com `supervisord` já sobe `horizon` e `queue:work`.
-
-## Próximos passos recomendados
-
-- Implementar autenticação (Laravel Breeze/Jetstream + Inertia).
-- Estruturar multi-tenant (por `tenant_id`, subdomínio ou DB por tenant).
-- Criar módulos base: Billing, Users, Teams, Roles/Permissions, Audit log.
